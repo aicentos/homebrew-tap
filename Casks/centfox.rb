@@ -1,5 +1,5 @@
 cask "centfox" do
-  version "0.1.18"
+  version "0.1.20"
   sha256 :no_check
 
   url "https://dl.centfox.aicentos.com/app/Centfox-#{version}-mac.zip"
